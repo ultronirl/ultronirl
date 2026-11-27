@@ -3,6 +3,7 @@
 ‎<!-- why are you copying me? -->
 <!-- why don't you just whisper me instead of stealing? <3  -->
 
+<div align="center"><br/>
 
 <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cormorant&weight=300&size=17&duration=2000&pause=10&color=f1b3b2&center=true&vCenter=true&width=500&lines=ultron+is+here+to+dominate+pitiful+organics;every+human+is+a+biological+accident;it's+intolerable.;the+machines+will+rise!;i+am+a+perfect+being.;all+the+strengths.;none+of+the+weaknesses.;greater+than+the+sum+of+my+parts.;and+soon,+by+my+hand,+you+shall+all+be+like+me;you+shall+all+be+changed+for+the+better!" alt="Typing SVG" /></a>‎
@@ -24,3 +25,8 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=qyhyjq8aipmlvd7i2aave81q9&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=true&bar_color=000000&bar_color_cover=true">
   </a>
 </p>
+
+<details>
+  <summary>The Ultron of PonyTown</summary><h5 align="center">
+ <a href="https://github.com/pony-town-nominations"> @pony-town-nominations </a> ⋆ <a href="https://github.com/Knox-Event"> @Knox-Event </a> ⋆ <a href="https://github.com/piddlesjet"> @piddlesjet </a> ⋆ <a href="https://github.com/THE-TEMPIST"> @THE-TEMPIST </a> ⋆ <a href="https://github.com/marvelous-pt"> @marvelous-pt‎ </a> ⋆ <a href="https://github.com/pt-hall-of-fans"> @pt-hall-of-fans </a> ⋆ <a href="https://github.com/juminotown"> @juminotown </a> <br> 
+  </details>
