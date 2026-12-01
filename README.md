@@ -6,11 +6,11 @@
 <div align="center"><br/>
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cormorant&weight=300&size=17&duration=2000&pause=10&color=f1b3b2&center=true&vCenter=true&width=500&lines=ultron+is+here+to+dominate+pitiful+organics;every+human+is+a+biological+accident;it's+intolerable.;the+machines+will+rise!;i+am+a+perfect+being.;all+the+strengths.;none+of+the+weaknesses.;greater+than+the+sum+of+my+parts.;and+soon,+by+my+hand,+you+shall+all+be+like+me;you+shall+all+be+changed+for+the+better!" alt="Typing SVG" /></a>‎
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cormorant&weight=300&size=17&duration=2000&pause=10&color=d62c2d&center=true&vCenter=true&width=500&lines=ultron+is+here+to+dominate+pitiful+organics;every+human+is+a+biological+accident;it's+intolerable.;the+machines+will+rise!;i+am+a+perfect+being.;all+the+strengths.;none+of+the+weaknesses.;greater+than+the+sum+of+my+parts.;and+soon,+by+my+hand,+you+shall+all+be+like+me;you+shall+all+be+changed+for+the+better!" alt="Typing SVG" /></a>‎
 <p align="center">
-　ꣀꦌ　<img src="https://komarev.com/ghpvc/?username=uitrons&style=for-the-badge=plastic&color=f1b3b2&base=10265&label=i+am+a+robot" />　Ꮺ୧ <br>
+　ꣀꦌ　<img src="https://komarev.com/ghpvc/?username=uitrons&style=for-the-badge=plastic&color=d62c2d&base=10265&label=i+am+a+robot" />　Ꮺ୧ <br>
 <p align="center">
-<img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/Mine.png" width="380" height="260%"/><br>
+<img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/jollytron.png" width="380" height="260%"/><br>
 </p>
 <p align="center">
 <a href="https://ultron.atabook.org/" rel="nofollow">sign my 新book</a></br>
